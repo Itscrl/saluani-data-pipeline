@@ -1,0 +1,8 @@
+{
+  "businesses": [{"business_id": "B001", "business_name": "Synthetic grower"}],
+  "markets": [{"market_id": "M001", "market_name": "Synthetic market"}],
+  "products": [
+    {"product_id": "P001", "product_name": "Tomato, grade A", "unit_code": "kg", "restock_threshold": "20.000"},
+    {"product_id": "P002", "product_name": "Cabbage, standard crate", "unit_code": "crate", "restock_threshold": "3.000"}
+  ]
+}

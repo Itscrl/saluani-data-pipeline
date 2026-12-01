@@ -1,0 +1,1 @@
+"""Synthetic inventory batch processing."""

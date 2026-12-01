@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saluani-data-pipeline"
+version = "0.1.0"
+description = "A synthetic inventory ledger for learning reliable batch data processing"
+requires-python = ">=3.12"
+dependencies = ["duckdb==2.0.1", "tzdata==2026.6"]
+
+[project.scripts]
+saluani = "saluani_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+saluani_pipeline = ["sql/*.sql", "catalog.json"]

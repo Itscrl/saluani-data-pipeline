@@ -1,0 +1,4 @@
+# Runtime dependencies installed in the fresh Python 3.12 validation environment.
+# The project itself is installed from pyproject.toml; build tooling is separate.
+duckdb==2.0.1
+tzdata==2026.6
